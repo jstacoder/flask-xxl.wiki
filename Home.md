@@ -17,4 +17,30 @@ INSTALLED_BLUEPRINTS = [
     'flask.ext.xxl.apps.auth.auth',
     'flask.ext.xxl.apps.admin.admin',
     'flask.ext.xxl.apps.page.page',
+    ]
+```
+
+same with template filters
+
+```python
+TEMPLATE_FILTERS = [
+    'bp_name.module.filter',
+    'flask.ext.xxl.core.filters.date_pretty',
+  ]
+```
+and context processors
+
+```python
+CONTEXT_PROCESSORS = [
+    'bp_name.module.ctx_processor',
+    'flask.ext.xxl.core.context_processors.add_func',
+]
+```
+and url modules
+
+```python
+URL_MODULES = [
+    'bp_name.urls',
+    'flask.ext.xxl.apps.auth.urls',
+]
 ```
