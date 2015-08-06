@@ -1,7 +1,7 @@
-* [home](https://github.com/jstacoder/flask-xxl/wiki)
+[home](https://github.com/jstacoder/flask-xxl/wiki)  
 
-* [Models](https://github.com/jstacoder/flask-xxl/wiki/Models---BaseMixin)
+[Models](https://github.com/jstacoder/flask-xxl/wiki/Models---BaseMixin)  
 
-* [Views](https://github.com/jstacoder/flask-xxl/wiki/Views---BaseView)
+[Views](https://github.com/jstacoder/flask-xxl/wiki/Views---BaseView)  
 
-* [tutorial pt.1](https://github.com/jstacoder/flask-xxl/wiki/Tutorial---basic-PT.1)
+[tutorial pt.1](https://github.com/jstacoder/flask-xxl/wiki/Tutorial---basic-PT.1)  
