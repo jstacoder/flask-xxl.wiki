@@ -6,6 +6,8 @@
 
 [Routes](https://github.com/jstacoder/flask-xxl/wiki/Routing---urls.py)  
 
+[Template Filters](https://github.com/jstacoder/flask-xxl/wiki/Template-Filters)  
+
 [tutorial pt.1](https://github.com/jstacoder/flask-xxl/wiki/Tutorial---basic-PT.1)  
 
 ---
