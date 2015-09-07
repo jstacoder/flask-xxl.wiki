@@ -5,6 +5,7 @@ To use the `BaseMixin` class, please define `DATABASE_URI` in your settings, ie:
 ```python
 DATABASE_URI = 'sqlite:///xxx.db'
 ```
+This does not work with `flask-sqlalchemy`, please do not use together or you will get errors. 
 
 For easy model creation, we have a class we can inherit many useful methods, `flask_xxl.basemodels.BaseMixin`. This class has a number of goodies:
 
