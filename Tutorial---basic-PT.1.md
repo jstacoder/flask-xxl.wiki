@@ -4,9 +4,9 @@
 
 ###__Contents__:
 
-1. [overview](#user-content-ch-1---overview)
-2. getting started
-3. the settings file 
+1. OverView
+2. Getting Started
+3. The Settings 
     * INSTALLED_BLUEPRINTS
     * TEMPLATE_FILTERS 
     * CONTEXT_PROCESSORS
@@ -16,7 +16,7 @@
 4. Flask, python and MTV
 5. Views - _part1_ _begining_
 6. Templates - _part1_ _begining_
-7. models
+7. Models
 8. Templates - _Advanced_
 9. Widgets
 10. Extending
